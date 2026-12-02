@@ -9,4 +9,8 @@ export class DogService {
   public introduce(): string {
     return '55555DCLD!';
   }
+
+  public modifyDetail(): string {
+    return 'Successsfully modified';
+  }
 }
